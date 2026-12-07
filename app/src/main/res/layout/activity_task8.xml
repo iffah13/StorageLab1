@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter student name or email"
+        android:inputType="text" />
+
+    <Button
+        android:id="@+id/btnSearch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Search Student" />
+
+    <Button
+        android:id="@+id/btnLoop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Run Cursor Loop" />
+
+    <Button
+        android:id="@+id/btnTrace"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Trace Cursor Position" />
+
+    <Button
+        android:id="@+id/btnCrash"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Test Cursor Error" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="OUTPUT:"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:paddingTop="12dp" />
+
+    <TextView
+        android:id="@+id/tvOutput"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:background="#EEEEEE"
+        android:padding="10dp"
+        android:textColor="#000000"
+        android:textSize="14sp"
+        android:scrollbars="vertical" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="STUDENT LIST:"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:paddingTop="10dp" />
+
+    <ListView
+        android:id="@+id/lvStudents"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

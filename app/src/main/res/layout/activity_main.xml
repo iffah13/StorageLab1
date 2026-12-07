@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Storage Lab"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Task 1: Android Storage Options"
+        android:textSize="16sp"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/btnTask2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Task 2 - Internal Storage" />
+
+    <Button
+        android:id="@+id/btnTask3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Task 3 - Shared Storage" />
+
+    <Button
+        android:id="@+id/btnTask4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Task 4 - SharedPreferences" />
+
+    <Button
+        android:id="@+id/btnTask5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Task 5 - JetPack Datastore" />
+
+    <Button
+        android:id="@+id/btnTask6"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Task 6 - SQLite Basics" />
+
+    <Button
+        android:id="@+id/btnTask7"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Task 7 - SQLite Helper &amp; CRUD" />
+
+</LinearLayout>
